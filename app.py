@@ -41,6 +41,16 @@ The goal right now is simple: prove that changes to the code show up in the live
 """
     )
 
+    gr.Markdown(
+        """
+## Next feature ideas
+
+- puzzle idea generator
+- small-model assistant
+- demo submission checklist
+"""
+    )
+
     builder_name = gr.Textbox(
         label="Your name",
         placeholder="Example: DeepZRJ",
